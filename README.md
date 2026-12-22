@@ -3,6 +3,11 @@
 
 ---
 
+## Alcance
+Este proyecto busca consolidar datos estructurados en un data warehouse, cuyas fuentes incluyen información relacionada a proyectos, trabajadores (administrativos y técnicos) e inventario de materiales. De esta forma el área de gerencia podrá visualizar el estado de los proyectos, personal asignado por proyecto, materiales utilizados por proyecto, materiales en stock en almacén, entre otros.
+
+---
+
 ## Objetivos
 - data/ : Dos bases de datos ERP y CRM que incluyen archivos CSV.
 - sql/ : Consultas SQL para procesos ETL y generación de reportes.
@@ -14,3 +19,8 @@
 - SQL Server (Tablas y vistas)
 - Power BI
 - GitHub
+
+---
+
+## Autor
+Sebastián Amado Chuccare
