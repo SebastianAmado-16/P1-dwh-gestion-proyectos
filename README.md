@@ -15,12 +15,12 @@ Este proyecto busca consolidar datos estructurados en un data warehouse, cuyas f
 
 ---
 
-## Tecnologías
+## 💡 Tecnologías
 - SQL Server (Tablas y vistas)
 - Power BI
 - GitHub
 
 ---
 
-## :trollface: Autor
+## 👤 Autor
 Sebastián Amado Chuccare
